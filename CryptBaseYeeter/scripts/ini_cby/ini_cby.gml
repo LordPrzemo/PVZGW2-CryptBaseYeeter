@@ -5,7 +5,7 @@ function ini_cby(mode){
 	if (mode == 1){
 	ini_open("CryptBaseYeeter.cby");
 	global.file_name = ini_read_string("CBY ini VD", "file_name", "/CryptBase.dll");
-    global.file_location_steam = ini_read_string("CBY ini VD", "file_location_steam", "C:/Program Files (x86)/Steam/steamapps/common/PVZGW2");
+    global.file_location_steam = ini_read_string("CBY ini VD", "file_location_steam", "E:\SteamLibrary\steamapps\common\PVZGW2;"
     global.file_location_origin = ini_read_string("CBY ini VD", "file_location_origin", "C:/Program Files (x86)/Origin Games/Plants vs Zombies Garden Warfare 2");
     global.tool_ver = ini_read_string("CBY ini VD", "tool_ver", "PVZGW2 - CryptBaseYeeter | v1.3");
     obj_delete.obj_delete.c_col1 = ini_read_real("CBY ini VD", "c_col1", $434343);
